@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>School Management System</title>
+    <link rel="stylesheet" href="index.css">
+  </head>
+  <body>
+    <h1>School Management System</h1>
+
+    <!-- ==================== STUDENT SECTION ==================== -->
+    <h2>Student Form</h2>
+    <form onsubmit="saveStudent(event)" id="formStudentRegistration">
+      <label style="color: blue">Student ID (for Update/Delete):</label><br />
+      <input type="text" id="StudentID" /><br />
+
+      <label>First Name:</label><br />
+      <input type="text" id="FirstName" /><br />
+
+      <label>Last Name:</label><br />
+      <input type="text" id="LastName" /><br />
+
+      <label>Standard:</label><br />
+      <input type="text" id="Standard" /><br />
+
+      <label>Phone Number:</label><br />
+      <input type="text" id="PhoneNumber" /><br />
+
+      <label>Address:</label><br />
+      <input type="text" id="Address" /><br />
+
+      <button type="submit">Save (POST)</button>
+      <button type="button" onclick="updateStudent()">Update (PUT)</button>
+      <button type="button" onclick="deleteStudent()">Delete (DELETE)</button>
+      <input
+        type="button"
+        value="Get Students (GET)"
+        onclick="getStudents()"
+      />
+    </form>
+    <div id="studentTable"></div>
+
+    <!-- ==================== TEACHING STAFF SECTION ==================== -->
+    <h2>Teaching Staff Form</h2>
+    <form onsubmit="saveTeacher(event)" id="formTeacher">
+      <label>Teacher ID (for Update/Delete):</label><br />
+      <input type="text" id="TeacherID" /><br />
+
+      <label>First Name:</label><br />
+      <input type="text" id="TFirstName" /><br />
+
+      <label>Last Name:</label><br />
+      <input type="text" id="TLastName" /><br />
+
+      <label>Subject:</label><br />
+      <input type="text" id="TSubject" /><br />
+
+      <label>Qualification:</label><br />
+      <input type="text" id="TQualification" /><br />
+
+      <button type="submit">Save (POST)</button>
+      <button type="button" onclick="updateTeacher()">Update (PUT)</button>
+      <button type="button" onclick="deleteTeacher()">Delete (DELETE)</button>
+      <input
+        type="button"
+        value="Get Teachers (GET)"
+        onclick="getTeachers()"
+      />
+    </form>
+    <div id="teacherTable"></div>
+
+    <!-- ==================== NON-TEACHING STAFF SECTION ==================== -->
+    <h2>Non-Teaching Staff Form</h2>
+    <form onsubmit="saveNonTeachingStaff(event)" id="formNonTeaching">
+      <label>Staff ID (for Update/Delete):</label><br />
+      <input type="text" id="NTStaffID" /><br />
+
+      <label>First Name:</label><br />
+      <input type="text" id="NTFirstName" /><br />
+
+      <label>Last Name:</label><br />
+      <input type="text" id="NTLastName" /><br />
+
+      <label>Qualification:</label><br />
+      <input type="text" id="NTQualification" /><br />
+
+      <label>Designation:</label><br />
+      <input type="text" id="NTDesignation" /><br />
+
+      <button type="submit">Save (POST)</button>
+      <button type="button" onclick="updateNonTeachingStaff()">Update (PUT)</button>
+      <button type="button" onclick="deleteNonTeachingStaff()">Delete (DELETE)</button>
+      <input
+        type="button"
+        value="Get Non-Teaching Staff (GET)"
+        onclick="getNonTeachingStaff()"
+      />
+    </form>
+    <div id="nonTeachingTable"></div>
+
+    <script src="./index.js"></script>
+  </body>
+</html>
